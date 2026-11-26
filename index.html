@@ -34,7 +34,7 @@
                     <a href="https://twitter.com/6WdOQUUs9hLy0as" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
                     <a href="https://www.facebook.com/spider123999/" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
                 </div>
-                <span class="page-index" data-page-index>01 / 07</span>
+                <span class="rail-date">今日 <time data-today></time></span>
             </div>
         </aside>
 
@@ -52,7 +52,7 @@
         </header>
 
         <main>
-            <section class="hero section" id="about" data-index="01 / 07">
+            <section class="hero section" id="about">
                 <div class="hero-copy reveal">
                     <p class="hero-role">UI/UX Designer</p>
                     <h1>許晉豪 <em>Hsu Chin-Hao</em></h1>
@@ -61,6 +61,7 @@
                         <a class="action-button action-primary" href="assets/resumes/Chin-Hao-Hsu_UIUX_Resume.pdf" target="_blank" rel="noopener" aria-label="UI/UX 履歷 PDF（在新分頁開啟）">UI/UX 履歷 <span>PDF ↗</span></a>
                         <a class="action-button" href="assets/resumes/Chin-Hao-Hsu_Visual-Production.pdf" target="_blank" rel="noopener" aria-label="影像製作履歷 PDF（在新分頁開啟）">影像製作履歷 <span>PDF ↗</span></a>
                         <a class="text-action" href="#work">查看作品 ↓</a>
+                        <a class="action-button" href="https://drive.google.com/file/d/1CCsFk1aR1AiyPnbFadmI9wQ9ngA8FS07/view?usp=sharing" target="_blank" rel="noopener">作品集 PDF</a>
                     </div>
                 </div>
                 <div class="hero-aside reveal" aria-label="快速資訊">
@@ -70,18 +71,67 @@
                 </div>
             </section>
 
-            <section class="section work-section" id="work" data-index="02 / 07">
+            <section class="section work-section" id="work">
                 <div class="section-heading reveal"><p class="eyebrow">SELECTED WORK</p><h2>作品總覽 <em>Selected</em></h2></div>
+                <div class="portfolio-link"><a class="action-button action-primary" href="https://drive.google.com/file/d/1CCsFk1aR1AiyPnbFadmI9wQ9ngA8FS07/view?usp=sharing" target="_blank" rel="noopener">查看完整作品集 PDF</a></div>
                 <div class="work-switcher reveal" role="tablist" aria-label="作品分類">
                     <button type="button" class="work-tab is-active" role="tab" aria-selected="true" aria-controls="web-panel" data-work="web"><i class="fas fa-desktop" aria-hidden="true"></i>UI/UX 與網頁</button>
                     <button type="button" class="work-tab" role="tab" aria-selected="false" aria-controls="logo-panel" data-work="logo"><i class="far fa-circle" aria-hidden="true"></i>Logo 設計</button>
                     <button type="button" class="work-tab" role="tab" aria-selected="false" aria-controls="video-panel" data-work="video"><i class="far fa-play-circle" aria-hidden="true"></i>影像製作</button>
                 </div>
-                <div class="work-panels reveal">
-                    <article class="work-panel is-active" id="web-panel" role="tabpanel" data-panel="web">
-                        <div class="work-copy"><p class="eyebrow">FEATURED PROJECT</p><h3>GatherMaster</h3><p class="item-kicker">活動管理平台｜網頁設計</p><p>負責網站整體 UI 設計，以主要色與輔助色建立介面系統，並為電腦、平板與手機規劃響應式體驗。</p><div class="work-actions"><a class="action-button" href="https://dev-www.gathermaster.com">開啟網站 <i class="fas fa-arrow-up" aria-hidden="true"></i></a><button class="text-action panel-next" type="button" data-next="logo">下一類作品 <i class="fas fa-arrow-right" aria-hidden="true"></i></button></div></div>
-                        <img src="assets/img/webdesign/GM_index.png" alt="GatherMaster 網頁設計畫面" />
-                    </article>
+                <div class="work-panels">
+                    <div class="work-panel project-grid is-active" id="web-panel" role="tabpanel" data-panel="web">
+                        <article class="project-card">
+                            <a href="projects.html#warehouse">
+                                <img src="assets/img/portfolio/warehouse.webp" alt="" width="798" height="548" loading="lazy" />
+                                <div class="project-card-copy">
+                                    <p class="item-kicker">企業後台 · UI/UX</p>
+                                    <h3>廠房倉儲管理系統</h3>
+                                    <p>把分散的倉儲資訊集中到管理介面，讓使用者快速辨識儲位狀態。</p>
+                                </div>
+                            </a>
+                        </article>
+                        <article class="project-card">
+                            <a href="projects.html#gaming">
+                                <img src="assets/img/portfolio/gaming.webp" alt="" width="1338" height="567" loading="lazy" />
+                                <div class="project-card-copy">
+                                    <p class="item-kicker">遊戲網站 · UI/UX</p>
+                                    <h3>遊戲官網</h3>
+                                    <p>把遊戲主題延伸至網站與會員介面，兼顧視覺風格與資訊辨識。</p>
+                                </div>
+                            </a>
+                        </article>
+                        <article class="project-card">
+                            <a href="projects.html#gathermaster">
+                                <img src="assets/img/portfolio/gathermaster.webp" alt="" width="1319" height="642" loading="lazy" />
+                                <div class="project-card-copy">
+                                    <p class="item-kicker">活動與場地管理租借平台 · UI/UX</p>
+                                    <h3>GatherMaster</h3>
+                                    <p>整合活動上架、探索與場地租借，讓訪客從同一個平台開始。</p>
+                                </div>
+                            </a>
+                        </article>
+                        <article class="project-card">
+                            <a href="projects.html#chat">
+                                <img src="assets/img/portfolio/chat.webp" alt="" width="1249" height="619" loading="lazy" />
+                                <div class="project-card-copy">
+                                    <p class="item-kicker">Wh8Chat · UI/UX</p>
+                                    <h3>內部溝通聊天系統</h3>
+                                    <p>為組織內部的跨部門溝通與協調設計聊天工具。</p>
+                                </div>
+                            </a>
+                        </article>
+                        <article class="project-card">
+                            <a href="projects.html#app-themes">
+                                <img src="assets/img/portfolio/app-themes.webp" alt="" width="1251" height="578" loading="lazy" />
+                                <div class="project-card-copy">
+                                    <p class="item-kicker">App 介面 · 視覺設計</p>
+                                    <h3>App 換皮換色設計</h3>
+                                    <p>透過色系與語系調整，讓介面適應不同版本的產品情境。</p>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
                     <article class="work-panel" id="logo-panel" role="tabpanel" hidden data-panel="logo">
                         <div class="work-copy"><p class="eyebrow">BRAND IDENTITY</p><h3>Logo 設計</h3><p class="item-kicker">品牌識別與視覺整理</p><p>包含川泉、XI TEA、SafeMate、StorageMaster、XI POP 與練習作品。以清楚的記憶點與延展性，建立各品牌的視覺語言。</p><div class="work-actions"><a class="action-button" href="assets/img/logo/川泉自然.pdf">查看識別提案 <i class="fas fa-arrow-right" aria-hidden="true"></i></a><button class="text-action panel-next" type="button" data-next="video">下一類作品 <i class="fas fa-arrow-right" aria-hidden="true"></i></button></div></div>
                         <div class="logo-mosaic"><img src="assets/img/logo/川泉.png" alt="川泉 Logo" /><img src="assets/img/logo/xitea.png" alt="XI TEA Logo" /><img src="assets/img/logo/safemate.png" alt="SafeMate Logo" /><img src="assets/img/logo/storagemaster.png" alt="StorageMaster Logo" /></div>
@@ -93,7 +143,7 @@
                 </div>
             </section>
 
-            <section class="section content-section" id="experience" data-index="03 / 07">
+            <section class="section content-section" id="experience">
                 <div class="section-heading reveal"><p class="eyebrow">EXPERIENCE</p><h2>經歷 <em>Practice</em></h2></div>
                 <div class="timeline">
                     <article class="timeline-item reveal"><p class="timeline-date">2020 — 2026</p><div><h3>UI/UX 設計 & QA</h3><p class="item-kicker">赫斯超感有限公司</p>
@@ -108,7 +158,7 @@
                 </div>
             </section>
 
-            <section class="section content-section split-section" id="education" data-index="04 / 07">
+            <section class="section content-section split-section" id="education">
                 <div class="section-heading reveal"><p class="eyebrow">EDUCATION</p><h2>學歷 <em>Foundation</em></h2></div>
                 <div class="split-list reveal">
                     <article><p>2014 — 2018</p><h3>崑山科技大學</h3><span>資訊傳播系</span><p>程式基礎、網頁設計、PHP／MySQL 資料庫與攝影實務。</p></article>
@@ -116,7 +166,7 @@
                 </div>
             </section>
 
-            <section class="section content-section" id="skills" data-index="05 / 07">
+            <section class="section content-section" id="skills">
                 <div class="section-heading reveal"><p class="eyebrow">CAPABILITIES</p><h2>專業能力 <em>Toolkit</em></h2></div>
                 <div class="skill-grid reveal">
                     <article><i class="fas fa-laptop-code" aria-hidden="true"></i><h3>網頁與介面</h3><p>HTML、CSS、JavaScript、Vue、RWD 與前端協作。</p></article>
@@ -124,16 +174,16 @@
                     <article><i class="fas fa-camera" aria-hidden="true"></i><h3>影像與活動</h3><p>攝影、剪輯、活動紀錄、團隊溝通與現場執行。</p></article>
                 </div>
                 <div class="tool-row reveal" aria-label="工具技能">
-                    <img src="assets/img/adobeicon/001-photoshop.svg" alt="Photoshop" /><img src="assets/img/adobeicon/003-illustrator.svg" alt="Illustrator" /><img src="assets/img/adobeicon/006-premier.svg" alt="Premiere" /><img src="assets/img/software/Figma-logo.svg" alt="Figma" /><img src="assets/img/microsoft/microsoft-excel.svg" alt="Excel" />
+                    <img src="assets/img/adobeicon/001-photoshop.svg" alt="Photoshop" /><img src="assets/img/adobeicon/003-illustrator.svg" alt="Illustrator" /><img src="assets/img/adobeicon/006-premier.svg" alt="Premiere" /><img src="assets/img/software/davinci-resolve.png" alt="DaVinci Resolve" title="DaVinci Resolve" /><img src="assets/img/software/Figma-logo.svg" alt="Figma" />
                 </div>
             </section>
 
-            <section class="section content-section interests-section" id="interests" data-index="06 / 07">
+            <section class="section content-section interests-section" id="interests">
                 <div class="section-heading reveal"><p class="eyebrow">INTERESTS</p><h2>持續探索 <em>Beyond Work</em></h2></div>
                 <p class="large-copy reveal">攝影、雜耍表演與活動籌辦，讓我練習在不同角色中觀察、協作與說故事；空閒時也持續學習 Arduino、Java、Python、Unity 等技術。</p>
             </section>
 
-            <section class="section content-section" id="ai-projects" data-index="07 / 07">
+            <section class="section content-section" id="ai-projects">
                 <div class="section-heading reveal"><p class="eyebrow">AI COLLABORATION</p><h2>AI 協作 <em>Web Projects</em></h2></div>
                 <p class="hero-intro reveal">與 AI 協作實作開發網站專案，將火舞、攝影與流星社群相關的想法，轉化為可實際瀏覽與使用的網站。</p>
                 <div class="timeline">

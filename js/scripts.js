@@ -1,15 +1,21 @@
 const uiState = { activeSection: "about", activeWork: "web", menuOpen: false };
 const sections = [...document.querySelectorAll("main .section")];
 const sectionLinks = [...document.querySelectorAll("[data-section]")];
-const pageIndex = document.querySelector("[data-page-index]");
+const today = document.querySelector("[data-today]");
 const menuToggle = document.querySelector(".menu-toggle");
 const topNavigation = document.querySelector(".top-navigation");
+
+today.dateTime = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Taipei",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+}).format(new Date());
+today.textContent = today.dateTime.slice(5).replace("-", "/");
 
 function setActiveSection(sectionId) {
     uiState.activeSection = sectionId;
     sectionLinks.forEach((link) => link.classList.toggle("is-active", link.dataset.section === sectionId));
-    const section = document.getElementById(sectionId);
-    if (section && pageIndex) pageIndex.textContent = section.dataset.index;
 }
 
 function setWorkPanel(workId) {
