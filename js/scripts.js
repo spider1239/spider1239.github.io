@@ -5,13 +5,25 @@ const today = document.querySelector("[data-today]");
 const menuToggle = document.querySelector(".menu-toggle");
 const topNavigation = document.querySelector(".top-navigation");
 
-today.dateTime = new Intl.DateTimeFormat("en-CA", {
-    timeZone: "Asia/Taipei",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-}).format(new Date());
-today.textContent = today.dateTime.slice(5).replace("-", "/");
+if (today) {
+    today.dateTime = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Taipei",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+    }).format(new Date());
+    today.textContent = today.dateTime.slice(5).replace("-", "/");
+}
+
+const languageLink = document.querySelector(".language-link");
+if (languageLink) {
+    const target = languageLink.getAttribute("href");
+    function syncLanguageLink() {
+        languageLink.setAttribute("href", target + window.location.hash);
+    }
+    syncLanguageLink();
+    window.addEventListener("hashchange", syncLanguageLink);
+}
 
 function setActiveSection(sectionId) {
     uiState.activeSection = sectionId;
@@ -40,7 +52,7 @@ sectionLinks.forEach((link) => link.addEventListener("click", () => {
 document.querySelectorAll(".work-tab").forEach((tab) => tab.addEventListener("click", () => setWorkPanel(tab.dataset.work)));
 document.querySelectorAll(".panel-next").forEach((button) => button.addEventListener("click", () => setWorkPanel(button.dataset.next)));
 
-menuToggle.addEventListener("click", () => {
+menuToggle?.addEventListener("click", () => {
     uiState.menuOpen = !uiState.menuOpen;
     menuToggle.setAttribute("aria-expanded", String(uiState.menuOpen));
     topNavigation.classList.toggle("is-open", uiState.menuOpen);

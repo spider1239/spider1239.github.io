@@ -67,13 +67,20 @@ button { color: inherit; font: inherit; }
 .rail-socials a:hover { color: var(--text); border-color: var(--accent); }
 .rail-date { color: var(--muted); font-size: 11px; letter-spacing: 0.1em; }
 
-.topbar { position: fixed; z-index: 3; top: 38px; left: calc(var(--rail-width) + 30px); right: 30px; display: flex; justify-content: center; pointer-events: none; }
+.topbar { position: fixed; z-index: 3; top: 38px; left: calc(var(--rail-width) + 30px); right: 30px; display: flex; justify-content: center; gap: 8px; pointer-events: none; }
 .top-navigation { display: flex; gap: 2px; padding: 6px; pointer-events: auto; border: 1px solid var(--line); background: var(--surface); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
 .top-link { position: relative; padding: 10px 27px; color: var(--muted); font-size: 13px; letter-spacing: 0.04em; transition: color 180ms ease, background-color 180ms ease; }
 .top-link::after { content: ""; position: absolute; height: 2px; bottom: 3px; left: 50%; width: 0; background: var(--accent); transition: width 180ms ease, left 180ms ease; }
 .top-link:hover, .top-link.is-active { color: var(--text); background: rgba(255, 255, 255, 0.025); }
 .top-link.is-active::after { left: 28%; width: 44%; }
 .menu-toggle { display: none; }
+.language-link { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 4px 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font-size: 13px; white-space: nowrap; pointer-events: auto; }
+.language-link:hover, .language-link:focus-visible { border-color: var(--accent); }
+.project-page-header > .language-link { float: right; }
+
+@media (min-width: 981px) {
+  html[lang="en"] .top-link { padding-inline: clamp(12px, calc(7vw - 58px), 27px); }
+}
 
 main { padding-left: var(--rail-width); }
 .section { max-width: 1320px; margin: 0 auto; padding: 150px 8vw 112px; scroll-margin-top: 25px; }
@@ -209,6 +216,8 @@ h2 { margin: 0; font-size: clamp(42px, 6vw, 78px); letter-spacing: -0.06em; font
   .section { padding: 104px 24px 80px; }
   .hero { min-height: auto; padding-top: 112px; padding-bottom: 56px; gap: 28px; }
   h1 { font-size: clamp(53px, 17vw, 76px); }
+  html[lang="en"] .hero h1 { font-size: clamp(46px, 13vw, 76px); }
+  html[lang="en"] .project-page-header h1 { font-size: clamp(38px, 10vw, 64px); }
   .hero-intro { text-align: left; }
   .hero-actions, .work-actions { align-items: flex-start; flex-direction: column; gap: 12px; }
   .hero-actions .action-button { width: 100%; justify-content: space-between; }
