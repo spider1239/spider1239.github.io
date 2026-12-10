@@ -3,54 +3,60 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="description" content="Five UI/UX design case studies by Chin-Hao Hsu" />
+        <meta name="description" content="From warehouse operations to venue booking, see how I turn complex workflows into clear interfaces." />
         <meta name="author" content="Chin-Hao Hsu" />
         <title>Chin-Hao Hsu | UI/UX Case Studies</title>
         <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
-        <link href="../css/styles.css?v=6c95618223a8" rel="stylesheet" />
+        <link href="../css/styles.css?v=20261210" rel="stylesheet" />
+        <link rel="canonical" href="https://spider1239.github.io/en/projects.html" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Chin-Hao Hsu | UI/UX Case Studies" />
+        <meta property="og:description" content="From warehouse operations to venue booking, see how I turn complex workflows into clear interfaces." />
+        <meta property="og:url" content="https://spider1239.github.io/en/projects.html" />
+        <meta property="og:image" content="https://spider1239.github.io/assets/img/portfolio/warehouse.webp" />
         <link rel="alternate" hreflang="zh-Hant" href="https://spider1239.github.io/projects.html" />
         <link rel="alternate" hreflang="en" href="https://spider1239.github.io/en/projects.html" />
     </head>
-    <body>
-        <div class="page-atmosphere" aria-hidden="true"></div>
+    <body class="portfolio-page">
         <main class="project-page">
             <header class="project-page-header">
                 <a class="language-link" href="../projects.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
                 <a class="text-action" href="index.html">Back to Home</a>
                 <h1>Design Case Studies</h1>
                 <a class="action-button action-primary" href="../assets/resumes/Chin-Hao-Hsu_Portfolio_EN.pdf" target="_blank" rel="noopener">View Full Portfolio PDF</a>
+                <nav class="case-index" aria-label="Case study navigation">
+                    <ol>
+                        <li><a href="#warehouse">Warehouse Management</a></li>
+                        <li><a href="#gathermaster">GatherMaster Venue Booking</a></li>
+                        <li><a href="#chat">Internal Messaging</a></li>
+                        <li><a href="#gaming">Gaming Websites</a></li>
+                        <li><a href="#app-themes">App Themes &amp; Reskins</a></li>
+                    </ol>
+                </nav>
             </header>
             <article class="project-case" id="warehouse">
                 <div>
                     <p class="item-kicker">Enterprise tools · UI/UX</p>
                     <h2>Warehouse Management System</h2>
-                    <p>The warehouse dashboard gives operators a single view of storage status. A floor plan mirrors the physical layout, while light and dark modes support different working environments.</p>
+                    <p>The client needed to manage racks, storage positions, and forklifts across several warehouses from one dashboard. I designed the dashboard and workflows around the layout operators already knew.</p>
+                    <h3>Use the physical warehouse as a reference</h3>
+                    <p>I mapped the interface to the physical racks and grouped status information for both individual operators and a central display. Light and dark modes support different lighting conditions. A separate team took over development.</p>
                     <div class="project-actions">
                         <a class="action-button" href="https://www.figma.com/design/cmdtJy2ZSon3XhAzhQpuen/TYG%E5%BB%A0%E6%88%BF%E7%B3%BB%E7%B5%B1?node-id=0-1&amp;t=ADTjxErejYdV7wsW-1" target="_blank" rel="noopener">View Warehouse Design in Figma</a>
                     </div>
                 </div>
                 <img src="../assets/img/portfolio/warehouse.webp" alt="Warehouse dashboard with a floor plan and color-coded storage status" width="798" height="548" loading="lazy" />
             </article>
-            <article class="project-case" id="gaming">
-                <div>
-                    <p class="item-kicker">Gaming websites · UI/UX</p>
-                    <h2>Gaming Websites</h2>
-                    <p>A Black Wukong-inspired site and ZEUS VR explore two visual directions. Each carries its colors and game motifs through the homepage, sign-in, and member screens, using grouping and hierarchy to make browsing easier.</p>
-                    <div class="project-actions">
-                        <a class="action-button" href="https://www.figma.com/design/1HMeXr7jRCtm7nNoxwHSLh/Casino%E9%BB%91%E6%82%9F%E7%A9%BA%E9%A2%A8%E6%A0%BC?node-id=6-2&amp;t=2zK6JVm2QZMBLDFa-1" target="_blank" rel="noopener">View Wukong-Inspired Design in Figma</a>
-                        <a class="action-button" href="https://www.figma.com/design/ZsX4qypbawdJKCJev4RkVW/%E5%AE%98%E7%B6%B2%E8%A8%AD%E8%A8%88%EF%BC%8DZEUS-VR?node-id=0-1&amp;t=mccwJk8BkmUiarll-1" target="_blank" rel="noopener">View ZEUS VR in Figma</a>
-                    </div>
-                </div>
-                <img src="../assets/img/portfolio/gaming.webp" alt="Wukong-inspired gaming homepage alongside the purple ZEUS VR website" width="1338" height="567" loading="lazy" />
-            </article>
             <article class="project-case" id="gathermaster">
                 <div>
                     <p class="item-kicker">Events &amp; venue booking · UI/UX</p>
                     <h2>GatherMaster</h2>
-                    <p>Separate entry points support event discovery and venue search. Custom event pages present the program, booking screens show available time slots, and detail pages consolidate locations and rules. I designed the interface and planned desktop, tablet, and mobile layouts.</p>
+                    <p>Organizers need to find available venues and publish events. Attendees need to discover events, understand the rules, and register. I designed the interface and planned desktop, tablet, and mobile layouts.</p>
+                    <h3>Give booking and event publishing separate paths</h3>
+                    <p>Venue search surfaces available time slots, while event pages collect location and rules. Organizers can create an event step by step and return to complete its details.</p>
                     <div class="project-actions">
                         <a class="action-button" href="https://www.figma.com/design/krsuAGdUajKPk8mwtkQz2g/GatherMaster?node-id=0-1&amp;t=asfl5KsJvUW16amV-1" target="_blank" rel="noopener">View GatherMaster in Figma</a>
                     </div>
@@ -61,18 +67,36 @@
                 <div>
                     <p class="item-kicker">Wh8Chat · UI/UX</p>
                     <h2>Internal Messaging</h2>
-                    <p>One interface combines group chats, member invitations, and security settings, so teams can coordinate work and manage membership and default permissions.</p>
+                    <p>This internal product concept supports coordination across departments. My UI/UX scope covered group messaging, member invitations, and security settings.</p>
+                    <h3>Set membership and permissions when creating a group</h3>
+                    <p>The group creation flow brings together basic details, invitations, and permissions so users can define who can participate before starting a conversation.</p>
                     <div class="project-actions">
                         <a class="action-button" href="https://www.figma.com/design/Y6pVBN53cmtIQROV9c8kvM/Wh8Chat?node-id=0-1&amp;t=O0hFyRH24acFNroU-1" target="_blank" rel="noopener">View Wh8Chat in Figma</a>
                     </div>
                 </div>
                 <img src="../assets/img/portfolio/chat.webp" alt="Wh8Chat group conversations, member invitations, and security settings" width="1249" height="619" loading="lazy" />
             </article>
+            <article class="project-case" id="gaming">
+                <div>
+                    <p class="item-kicker">Gaming websites · UI/UX</p>
+                    <h2>Gaming Websites</h2>
+                    <p>A Wukong-inspired site and ZEUS VR demonstrate two visual directions across the home and member screens.</p>
+                    <h3>Carry different themes through a familiar workflow</h3>
+                    <p>Theme colors and artwork vary by game while the account and payment flows retain their familiar structure. Grouped content helps users scan the interface.</p>
+                    <div class="project-actions">
+                        <a class="action-button" href="https://www.figma.com/design/1HMeXr7jRCtm7nNoxwHSLh/Casino%E9%BB%91%E6%82%9F%E7%A9%BA%E9%A2%A8%E6%A0%BC?node-id=6-2&amp;t=2zK6JVm2QZMBLDFa-1" target="_blank" rel="noopener">View Wukong-Inspired Design in Figma</a>
+                        <a class="action-button" href="https://www.figma.com/design/ZsX4qypbawdJKCJev4RkVW/%E5%AE%98%E7%B6%B2%E8%A8%AD%E8%A8%88%EF%BC%8DZEUS-VR?node-id=0-1&amp;t=mccwJk8BkmUiarll-1" target="_blank" rel="noopener">View ZEUS VR in Figma</a>
+                    </div>
+                </div>
+                <img src="../assets/img/portfolio/gaming.webp" alt="Wukong-inspired gaming homepage alongside the purple ZEUS VR website" width="1338" height="567" loading="lazy" />
+            </article>
             <article class="project-case" id="app-themes">
                 <div>
                     <p class="item-kicker">App interfaces · Visual design</p>
                     <h2>App Themes &amp; Reskins</h2>
-                    <p>I adapted backgrounds, buttons, bottom navigation, and language while preserving the main actions and hierarchy. Light and dark screens demonstrate how the layout extends to different themes.</p>
+                    <p>This UI concept explores gold, dark, and light themes for the same app.</p>
+                    <h3>Adapt themes and language across markets</h3>
+                    <p>The main actions, bottom navigation, and content hierarchy stay consistent while backgrounds, button colors, and language change by version.</p>
                     <div class="project-actions">
                         <a class="action-button" href="https://www.figma.com/design/jUTZ3RIVP0xL9yAHRdtAX0/ESB?node-id=0-1&amp;t=kMM6ujwxCgJdCvT1-1" target="_blank" rel="noopener">View ESB in Figma</a>
                         <a class="action-button" href="https://www.figma.com/board/Rge3u0NGDYCVmvbz46w0vP/Design-critique---WH8-App?node-id=0-1&amp;t=GpNwhUseN1SGkvGi-1" target="_blank" rel="noopener">View Design Critique in FigJam</a>
@@ -80,10 +104,16 @@
                 </div>
                 <img src="../assets/img/portfolio/app-themes.webp" alt="Three app screens showing gold, dark, and light themes" width="1251" height="578" loading="lazy" />
             </article>
-            <footer class="project-page-header">
-                <a class="text-action" href="index.html">Back to Home</a>
+            <footer class="case-contact">
+                <h2>Contact and résumé</h2>
+                <div class="project-actions">
+                    <a class="action-button action-primary" href="mailto:spider1239999@gmail.com">Email</a>
+                    <a class="action-button" href="https://www.linkedin.com/in/晉豪-許-8800a1100/">LinkedIn</a>
+                    <a class="action-button" href="../assets/resumes/Chin-Hao-Hsu_UIUX_Resume.pdf">UI/UX résumé PDF (Chinese)</a>
+                    <a class="action-button" href="index.html#work">Back to all work</a>
+                </div>
             </footer>
         </main>
-        <script src="../js/scripts.js?v=f03a85496f69"></script>
+        <script src="../js/scripts.js?v=20261210"></script>
     </body>
 </html>

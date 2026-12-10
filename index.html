@@ -1,201 +1,189 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-Hant">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="description" content="許晉豪｜UI/UX 設計、網頁設計與影像製作作品集" />
-        <meta name="author" content="許晉豪" />
-        <title>許晉豪｜UI/UX Designer 作品集</title>
-        <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
-        <script src="https://use.fontawesome.com/releases/v5.13.0/js/all.js" crossorigin="anonymous"></script>
-        <link href="css/styles.css?v=6c95618223a8" rel="stylesheet" />
-        <link rel="alternate" hreflang="zh-Hant" href="https://spider1239.github.io/" />
-        <link rel="alternate" hreflang="en" href="https://spider1239.github.io/en/" />
-    </head>
-    <body>
-        <div class="page-atmosphere" aria-hidden="true"></div>
-        <aside class="side-rail" aria-label="頁面導覽">
-            <a class="portrait-link" href="#about" aria-label="回到關於我">
-                <img src="assets/img/profile.jpg" alt="許晉豪" />
-            </a>
-            <nav class="rail-nav">
-                <a class="rail-link is-active" href="#about" data-section="about"><i class="fas fa-home" aria-hidden="true"></i><span>關於我</span></a>
-                <a class="rail-link rail-work" href="#work" data-section="work"><i class="fas fa-th" aria-hidden="true"></i><span>作品</span></a>
-                <a class="rail-link" href="#experience" data-section="experience"><i class="fas fa-briefcase" aria-hidden="true"></i><span>經歷</span></a>
-                <a class="rail-link" href="#education" data-section="education"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span>學歷</span></a>
-                <a class="rail-link" href="#skills" data-section="skills"><i class="fas fa-code" aria-hidden="true"></i><span>專業能力</span></a>
-                <a class="rail-link" href="#interests" data-section="interests"><i class="far fa-star" aria-hidden="true"></i><span>興趣</span></a>
-                <a class="rail-link" href="#ai-projects" data-section="ai-projects"><i class="fas fa-laptop-code" aria-hidden="true"></i><span>AI 協作</span></a>
-            </nav>
-            <div class="rail-footer">
-                <div class="rail-socials" aria-label="社群連結">
-                    <a href="https://www.linkedin.com/in/晉豪-許-8800a1100/" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-                    <a href="https://twitter.com/6WdOQUUs9hLy0as" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
-                    <a href="https://www.facebook.com/spider123999/" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
-                </div>
-                <span class="rail-date">今日 <time data-today></time></span>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="許晉豪 Benson Hsu 的個人作品集。UI/UX 設計、前端開發、影像創作與網站專案。">
+    <title>許晉豪｜UI/UX Designer 作品集</title>
+    <link rel="icon" href="assets/img/favicon.ico">
+    <link rel="canonical" href="https://spider1239.github.io/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://spider1239.github.io/">
+    <link rel="alternate" hreflang="en" href="https://spider1239.github.io/en/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="許晉豪｜UI/UX Designer 作品集">
+    <meta property="og:description" content="UI/UX 設計、前端開發、影像創作與網站專案。">
+    <meta property="og:url" content="https://spider1239.github.io/">
+    <meta property="og:image" content="https://spider1239.github.io/assets/img/redesign/portrait.png">
+    <link rel="preload" href="assets/fonts/studio-han-serif-regular.otf" as="font" type="font/otf" crossorigin>
+    <link rel="stylesheet" href="css/portfolio.css">
+    <script src="js/scripts.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#work">跳至作品</a>
+    <img class="site-map" src="assets/img/redesign/taiwan.svg" width="474" height="894" alt="">
+    <main class="page">
+        <section class="welcome" id="about" aria-labelledby="intro-title">
+            <div class="screen-content">
+                <img class="portrait" src="assets/img/redesign/portrait.png" width="184" height="184" alt="許晉豪">
+                <h1 class="intro" id="intro-title">
+                    <span class="intro-greeting">感謝你來到此處</span>
+                    我是<strong class="intro-name">許晉豪</strong>，也可以叫我 <strong>Benson</strong> 或是 <strong>Spihao</strong>
+                </h1>
+                <p class="personal-statement">
+                    我來自台灣，我是一名 UI/UX 設計師<br>
+                    但也不只是一名設計師，想了解更多？<br>
+                    那就繼續看下去......
+                </p>
+                <address class="contact welcome-contact">
+                    <a class="contact-phone" href="tel:+886918540850">(+886) 0918540850</a>
+                    <ul class="social-links" aria-label="社群連結">
+                        <li><a href="https://www.behance.net/spider1239cb1e" target="_blank" rel="noopener"><img src="assets/img/redesign/behance.svg" width="52" height="52" alt="Behance"></a></li>
+                        <li><a href="https://www.linkedin.com/in/bensonspihao" target="_blank" rel="noopener"><img src="assets/img/redesign/linkedin.svg" width="52" height="52" alt="LinkedIn"></a></li>
+                        <li><a href="https://x.com/6WdOQUUs9hLy0as" target="_blank" rel="noopener"><img src="assets/img/redesign/x.svg" width="52" height="52" alt="X"></a></li>
+                        <li><a href="https://github.com/spider1239" target="_blank" rel="noopener"><img src="assets/img/redesign/github.svg" width="52" height="52" alt="GitHub"></a></li>
+                    </ul>
+                    <a class="contact-email" href="mailto:spider1239999@gmail.com">spider1239999@gmail.com</a>
+                </address>
             </div>
-        </aside>
+        </section>
 
-        <header class="topbar">
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="top-navigation"><i class="fas fa-bars" aria-hidden="true"></i><span>選單</span></button>
-            <nav class="top-navigation" id="top-navigation" aria-label="主要導覽">
-                <a class="top-link is-active" href="#about" data-section="about">關於我</a>
-                <a class="top-link" href="#work" data-section="work">作品</a>
-                <a class="top-link" href="#experience" data-section="experience">經歷</a>
-                <a class="top-link" href="#education" data-section="education">學歷</a>
-                <a class="top-link" href="#skills" data-section="skills">專業能力</a>
-                <a class="top-link" href="#interests" data-section="interests">興趣</a>
-                <a class="top-link" href="#ai-projects" data-section="ai-projects">AI 協作</a>
-            </nav>
-            <a class="language-link" href="en/" lang="en" hreflang="en">English</a>
-        </header>
+        <section class="overview" id="skills" aria-labelledby="skills-title">
+            <div class="screen-content">
+                <h2 class="visually-hidden" id="skills-title">專業能力</h2>
+                <img class="skills-lines" src="assets/img/redesign/skills-lines.svg" alt="">
+                <div class="skill skill-design" lang="en">
+                    <img class="skill-icon" src="assets/img/redesign/design-icon.svg" alt="">
+                    <h3>Design</h3>
+                    <p>UI Design · UX Design · Visual Design · Interaction Design<br>Web Design · Graphic Design</p>
+                    <p class="skill-note">Try to learn more......</p>
+                </div>
+                <div class="skill skill-code" lang="en">
+                    <img class="skill-icon" src="assets/img/redesign/code-icon.svg" alt="">
+                    <h3>Code</h3>
+                    <p>Frontend Development · HTML / CSS · JavaScript<br>React · Vue</p>
+                    <p class="skill-note">or more collaboration with AI......</p>
+                </div>
+                <div class="skill skill-creation" lang="en">
+                    <img class="skill-icon" src="assets/img/redesign/creation-icon.svg" alt="">
+                    <h3>Creation</h3>
+                    <p>Camera · Video editing</p>
+                </div>
+            </div>
+        </section>
 
-        <main>
-            <section class="hero section" id="about">
-                <div class="hero-copy reveal">
-                    <p class="hero-role">UI/UX Designer</p>
-                    <h1>許晉豪 <em>Hsu Chin-Hao</em></h1>
-                    <p class="hero-intro">我有產品介面、響應式網站與 QA 經驗，從需求釐清、Wireframe 到上線驗證，與工程團隊一起把設計落實為清楚、易用的操作流程。</p>
-                    <div class="hero-actions">
-                        <a class="action-button action-primary" href="assets/resumes/Chin-Hao-Hsu_UIUX_Resume.pdf" target="_blank" rel="noopener" aria-label="UI/UX 履歷 PDF（在新分頁開啟）">UI/UX 履歷 <span>PDF ↗</span></a>
-                        <a class="action-button" href="assets/resumes/Chin-Hao-Hsu_Visual-Production.pdf" target="_blank" rel="noopener" aria-label="影像製作履歷 PDF（在新分頁開啟）">影像製作履歷 <span>PDF ↗</span></a>
-                        <a class="text-action" href="#work">查看作品 ↓</a>
-                        <a class="action-button" href="https://drive.google.com/file/d/1CCsFk1aR1AiyPnbFadmI9wQ9ngA8FS07/view?usp=sharing" target="_blank" rel="noopener">作品集 PDF</a>
-                    </div>
+        <section class="experience" id="experience" aria-labelledby="experience-title">
+            <div class="screen-content">
+                <h2 class="visually-hidden" id="experience-title">經歷</h2>
+                <p class="experience-note note-opening" data-reveal>人生就像一條波浪......<br>有低有高，但總是一步一步往前進</p>
+                <div class="timeline-wave" aria-hidden="true">
+                    <img src="assets/img/redesign/timeline-wave.svg" width="1324" height="425" alt="">
+                    <svg class="timeline-signal" viewBox="0 0 1324 425" focusable="false">
+                        <path pathLength="100" transform="translate(0 1.5)"/>
+                    </svg>
                 </div>
-                <div class="hero-aside reveal" aria-label="快速資訊">
-                    <p>台南市，東區</p>
-                    <a href="tel:+886918540850">0918 - 540 - 850</a>
-                    <a href="mailto:spider1239999@gmail.com">spider1239999@gmail.com</a>
-                </div>
-            </section>
+                <button class="timeline-play" type="button" data-reveal data-pause-label="暫停經歷時間軸" aria-label="播放經歷時間軸" hidden>
+                    <img src="assets/img/redesign/timeline-play.svg" width="80" height="80" alt="">
+                </button>
+                <ol class="timeline">
+                    <li class="timeline-entry timeline-first" data-reveal>
+                        <h3>UI/UX Designer</h3>
+                        <p class="timeline-date">翔濬科技・2019 - 2020</p>
+                        <p class="timeline-description">負責公司網站整體 UI 設計、前端切版協作與網路行銷素材，同時完成品牌 Logo 與企業識別整理。</p>
+                    </li>
+                    <li class="timeline-entry timeline-second" data-reveal>
+                        <h3>UI/UX Designer &amp; QA</h3>
+                        <p class="timeline-date">赫斯超感有限公司・2020 - 2026</p>
+                        <p class="timeline-description">負責核心產品與專案網站的需求釐清、線框稿及介面設計。<br>與工程團隊確認實作限制，並參與產品測試、流程檢視及上線協作。</p>
+                    </li>
+                    <li class="timeline-entry timeline-third" data-reveal>
+                        <h3>青年百億計劃</h3>
+                        <p class="timeline-date">斯洛維尼亞、德國・2026</p>
+                        <p class="timeline-description">與其他青年代表台灣前往國外進行海外交流，屬於個人興趣性質的活動。<br>但同時帶給我更廣闊的視野、國際觀念以及合作方式。</p>
+                    </li>
+                </ol>
+                <p class="experience-note note-closing" data-reveal>時代在推進<br>我也在嘗試尋找最適合自己的方式</p>
+            </div>
+        </section>
 
-            <section class="section work-section" id="work">
-                <div class="section-heading reveal"><p class="eyebrow">SELECTED WORK</p><h2>作品總覽 <em>Selected</em></h2></div>
-                <div class="portfolio-link"><a class="action-button action-primary" href="https://drive.google.com/file/d/1CCsFk1aR1AiyPnbFadmI9wQ9ngA8FS07/view?usp=sharing" target="_blank" rel="noopener">查看完整作品集 PDF</a></div>
-                <div class="work-switcher reveal" role="tablist" aria-label="作品分類">
-                    <button type="button" class="work-tab is-active" role="tab" aria-selected="true" aria-controls="web-panel" data-work="web"><i class="fas fa-desktop" aria-hidden="true"></i>UI/UX 與網頁</button>
-                    <button type="button" class="work-tab" role="tab" aria-selected="false" aria-controls="logo-panel" data-work="logo"><i class="far fa-circle" aria-hidden="true"></i>Logo 設計</button>
-                    <button type="button" class="work-tab" role="tab" aria-selected="false" aria-controls="video-panel" data-work="video"><i class="far fa-play-circle" aria-hidden="true"></i>影像製作</button>
-                </div>
-                <div class="work-panels">
-                    <div class="work-panel project-grid is-active" id="web-panel" role="tabpanel" data-panel="web">
-                        <article class="project-card">
-                            <a href="projects.html#warehouse">
-                                <img src="assets/img/portfolio/warehouse.webp" alt="" width="798" height="548" loading="lazy" />
-                                <div class="project-card-copy">
-                                    <p class="item-kicker">企業後台 · UI/UX</p>
-                                    <h3>廠房倉儲管理系統</h3>
-                                    <p>把分散的倉儲資訊集中到管理介面，讓使用者快速辨識儲位狀態。</p>
-                                </div>
-                            </a>
-                        </article>
-                        <article class="project-card">
-                            <a href="projects.html#gaming">
-                                <img src="assets/img/portfolio/gaming.webp" alt="" width="1338" height="567" loading="lazy" />
-                                <div class="project-card-copy">
-                                    <p class="item-kicker">遊戲網站 · UI/UX</p>
-                                    <h3>遊戲官網</h3>
-                                    <p>把遊戲主題延伸至網站與會員介面，兼顧視覺風格與資訊辨識。</p>
-                                </div>
-                            </a>
-                        </article>
-                        <article class="project-card">
-                            <a href="projects.html#gathermaster">
-                                <img src="assets/img/portfolio/gathermaster.webp" alt="" width="1319" height="642" loading="lazy" />
-                                <div class="project-card-copy">
-                                    <p class="item-kicker">活動與場地管理租借平台 · UI/UX</p>
-                                    <h3>GatherMaster</h3>
-                                    <p>整合活動上架、探索與場地租借，讓訪客從同一個平台開始。</p>
-                                </div>
-                            </a>
-                        </article>
-                        <article class="project-card">
-                            <a href="projects.html#chat">
-                                <img src="assets/img/portfolio/chat.webp" alt="" width="1249" height="619" loading="lazy" />
-                                <div class="project-card-copy">
-                                    <p class="item-kicker">Wh8Chat · UI/UX</p>
-                                    <h3>內部溝通聊天系統</h3>
-                                    <p>為組織內部的跨部門溝通與協調設計聊天工具。</p>
-                                </div>
-                            </a>
-                        </article>
-                        <article class="project-card">
-                            <a href="projects.html#app-themes">
-                                <img src="assets/img/portfolio/app-themes.webp" alt="" width="1251" height="578" loading="lazy" />
-                                <div class="project-card-copy">
-                                    <p class="item-kicker">App 介面 · 視覺設計</p>
-                                    <h3>App 換皮換色設計</h3>
-                                    <p>透過色系與語系調整，讓介面適應不同版本的產品情境。</p>
-                                </div>
-                            </a>
-                        </article>
-                    </div>
-                    <article class="work-panel" id="logo-panel" role="tabpanel" hidden data-panel="logo">
-                        <div class="work-copy"><p class="eyebrow">BRAND IDENTITY</p><h3>Logo 設計</h3><p class="item-kicker">品牌識別與視覺整理</p><p>包含川泉、XI TEA、SafeMate、StorageMaster、XI POP 與練習作品。以清楚的記憶點與延展性，建立各品牌的視覺語言。</p><div class="work-actions"><a class="action-button" href="assets/img/logo/川泉自然.pdf">查看識別提案 <i class="fas fa-arrow-right" aria-hidden="true"></i></a><button class="text-action panel-next" type="button" data-next="video">下一類作品 <i class="fas fa-arrow-right" aria-hidden="true"></i></button></div></div>
-                        <div class="logo-mosaic"><img src="assets/img/logo/川泉.png" alt="川泉 Logo" /><img src="assets/img/logo/xitea.png" alt="XI TEA Logo" /><img src="assets/img/logo/safemate.png" alt="SafeMate Logo" /><img src="assets/img/logo/storagemaster.png" alt="StorageMaster Logo" /></div>
+        <section class="portfolio" id="work" aria-labelledby="portfolio-title">
+            <div class="screen-content">
+                <header class="portfolio-intro">
+                    <h2 id="portfolio-title" lang="en">My Portfolio</h2>
+                    <p>我具有約 7 年 UI/UX 設計經驗，擅長製作 B2B 內部系統與產品網站。<br>也善於製作流程、線框稿與介面，與工程團隊討論實作及維護限制，並參與產品測試與上線。</p>
+                </header>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <p class="project-number" lang="en">PROJECT  /  01</p>
+                        <h3>廠房倉儲管理系統</h3>
+                        <p class="project-category">企業後台・UI/UX Design</p>
+                        <a class="project-preview" href="projects.html#warehouse" aria-label="閱讀廠房倉儲管理系統案例">
+                            <img src="assets/img/redesign/warehouse.png" width="260" height="185" loading="lazy" alt="">
+                        </a>
+                        <a class="figma-link" href="https://www.figma.com/design/cmdtJy2ZSon3XhAzhQpuen/TYG廠房系統?node-id=0-1&amp;t=ADTjxErejYdV7wsW-1" target="_blank" rel="noopener" aria-label="廠房倉儲管理系統 Figma Link">Figma Link</a>
                     </article>
-                    <article class="work-panel" id="video-panel" role="tabpanel" hidden data-panel="video">
-                        <div class="work-copy"><p class="eyebrow">MOTION / FILM</p><h3>影像製作</h3><p class="item-kicker">攝影、剪輯與後期</p><p>從商業形象片、火藝社寒訓的熱血紀錄，到帶有觀察感的街拍 POV 與俐落的產品開箱，將現場氛圍與故事節奏轉化為影像內容。</p><div class="work-actions"><a class="action-button" href="https://www.youtube.com/watch?v=te_XBSfkFhE">形象影像 <i class="fas fa-arrow-up" aria-hidden="true"></i></a><a class="action-button" href="https://youtu.be/r1KvTENVHOo?si=-53KClK8yE_1wHaU">火藝社寒訓紀錄 <i class="fas fa-arrow-up" aria-hidden="true"></i></a><a class="action-button" href="https://youtu.be/g2uHwKunT88?si=l5ZtVUODL8ITl9-9">臺南街拍 POV <i class="fas fa-arrow-up" aria-hidden="true"></i></a><a class="action-button" href="https://youtu.be/FzyWvu45nEk?si=OZFVXZXR7Az0YJua">M5 MacBook Pro 開箱 <i class="fas fa-arrow-up" aria-hidden="true"></i></a><button class="text-action panel-next" type="button" data-next="web">回到網頁作品 <i class="fas fa-arrow-right" aria-hidden="true"></i></button></div></div>
-                        <a class="video-frame" href="https://www.youtube.com/watch?v=te_XBSfkFhE" aria-label="在 YouTube 播放群雅室內設計 2018 CF 形象影像"><img src="https://i.ytimg.com/vi/te_XBSfkFhE/hqdefault.jpg" alt="群雅室內設計 2018 CF 形象影像預覽" /><span>在 YouTube 播放 <i class="fas fa-play" aria-hidden="true"></i></span></a>
+                    <article class="project-card project-gather">
+                        <img class="project-rear" src="assets/img/redesign/gathermaster-rear.png" width="329" height="366" loading="lazy" alt="">
+                        <p class="project-number" lang="en">PROJECT  /  02</p>
+                        <h3>GatherMaster</h3>
+                        <p class="project-category">活動與場地管理租借平台・UI/UX Design</p>
+                        <a class="project-preview" href="projects.html#gathermaster" aria-label="閱讀 GatherMaster 案例">
+                            <img src="assets/img/redesign/gathermaster.png" width="260" height="185" loading="lazy" alt="">
+                        </a>
+                        <a class="figma-link" href="https://www.figma.com/design/krsuAGdUajKPk8mwtkQz2g/GatherMaster?node-id=0-1&amp;t=asfl5KsJvUW16amV-1" target="_blank" rel="noopener" aria-label="GatherMaster Figma Link">Figma Link</a>
+                    </article>
+                    <article class="project-card">
+                        <p class="project-number" lang="en">PROJECT  /  03</p>
+                        <h3>遊戲官網</h3>
+                        <p class="project-category">品牌官網・UI/UX Design</p>
+                        <a class="project-preview" href="projects.html#gaming" aria-label="閱讀遊戲官網案例">
+                            <img src="assets/img/redesign/gaming.png" width="260" height="185" loading="lazy" alt="">
+                        </a>
+                        <a class="figma-link" href="https://www.figma.com/design/ZsX4qypbawdJKCJev4RkVW/官網設計－ZEUS-VR?node-id=0-1&amp;t=mccwJk8BkmUiarll-1" target="_blank" rel="noopener" aria-label="遊戲官網 Figma Link">Figma Link</a>
+                    </article>
+                    <article class="project-card">
+                        <p class="project-number" lang="en">PROJECT  /  04</p>
+                        <h3>App Design</h3>
+                        <p class="project-category">App・UI/UX Design</p>
+                        <a class="project-preview project-app" href="projects.html#app-themes" aria-label="閱讀 App Design 案例">
+                            <img src="assets/img/redesign/app-light.png" width="110" height="190" loading="lazy" alt="">
+                            <img src="assets/img/redesign/app-dark.png" width="110" height="190" loading="lazy" alt="">
+                        </a>
+                        <a class="figma-link" href="https://www.figma.com/board/Rge3u0NGDYCVmvbz46w0vP/Design-critique---WH8-App?node-id=0-1&amp;t=GpNwhUseN1SGkvGi-1" target="_blank" rel="noopener" aria-label="App Design Figma Link">Figma Link</a>
                     </article>
                 </div>
-            </section>
+                <img class="portfolio-folder" src="assets/img/redesign/folder.svg" loading="lazy" alt="">
+                <p class="portfolio-note">正在試著做出更多作品<br>但我需要更多經驗跟磨練......</p>
+            </div>
+        </section>
 
-            <section class="section content-section" id="experience">
-                <div class="section-heading reveal"><p class="eyebrow">EXPERIENCE</p><h2>經歷 <em>Practice</em></h2></div>
-                <div class="timeline">
-                    <article class="timeline-item reveal"><p class="timeline-date">2020 — 2026</p><div><h3>UI/UX 設計 & QA</h3><p class="item-kicker">赫斯超感有限公司</p>
-                        <p>負責公司核心產品與多項專案網站之 UI / UX 設計，參與需求釐清、Wireframe 規劃、介面設計與實際上線流程。</p>
-                        <p>與工程團隊密切協作，於設計階段即考量 開發可行性與維護成本，降低設計與實作落差。參與產品測試與使用流程檢視，協助優化操作動線與介面一致性，提升整體使用體驗。</p>
-                        <p>在資源與人力有限的情境下，同時兼顧產品功能、視覺一致性與品牌呈現。</p>
-
-</div></article>
-                    <article class="timeline-item reveal"><p class="timeline-date">2019 — 2020</p><div><h3>UI/UX 設計</h3><p class="item-kicker">翔濬科技</p><p>負責公司網站整體 UI 設計、前端切版協作與網路行銷素材，同時完成品牌 Logo 與企業識別整理。</p></div></article>
-                    <article class="timeline-item reveal"><p class="timeline-date">2017 — 2018</p><div><h3>攝影部專員</h3><p class="item-kicker">TEDxTainan（現 TEDxAnping）</p><p>負責活動攝影、修圖與成品輸出；依活動需求進行錄影和後期剪輯，將活動內容轉化為推廣影像。</p></div></article>
-                    <article class="timeline-item reveal"><p class="timeline-date">2019 — 2026</p><div><h3>校外指導老師</h3><p class="item-kicker">成大火舞藝術社</p><p>投入火舞社群教學與活動協作，持續累積團隊帶領、現場執行與跨領域溝通經驗。</p></div></article>
+        <section class="web-projects" id="ai-projects" aria-labelledby="web-projects-title">
+            <div class="screen-content">
+                <h2 id="web-projects-title" lang="en"><strong>Web</strong><span>project</span></h2>
+                <div class="web-project-grid">
+                    <img class="web-star" src="assets/img/redesign/web-star.svg" alt="">
+                    <a class="web-meteor" href="https://taiwan-meteor-challenge-manager.candidblimp2.chatgpt.site" target="_blank" rel="noopener">臺灣流星挑戰管理平台<img src="assets/img/redesign/external.svg" width="24" height="24" alt=""></a>
+                    <a class="web-photo" href="https://spider1239.github.io/southareaFirePhoto.github.io/" target="_blank" rel="noopener">攝影作品呈現網站<img src="assets/img/redesign/external.svg" width="24" height="24" alt=""></a>
+                    <a class="web-map" href="https://flowdonkey0622.github.io/TaiwanFireDanceMap/" target="_blank" rel="noopener">台灣火舞地圖＆資料庫<img src="assets/img/redesign/external.svg" width="24" height="24" alt=""></a>
                 </div>
-            </section>
+            </div>
+        </section>
+    </main>
 
-            <section class="section content-section split-section" id="education">
-                <div class="section-heading reveal"><p class="eyebrow">EDUCATION</p><h2>學歷 <em>Foundation</em></h2></div>
-                <div class="split-list reveal">
-                    <article><p>2014 — 2018</p><h3>崑山科技大學</h3><span>資訊傳播系</span><p>程式基礎、網頁設計、PHP／MySQL 資料庫與攝影實務。</p></article>
-                    <article><p>2011 — 2014</p><h3>長榮高級中學</h3><span>廣告設計科</span><p>設計學理、數位繪圖、創意發想與美感鑑賞能力。</p></article>
-                </div>
-            </section>
-
-            <section class="section content-section" id="skills">
-                <div class="section-heading reveal"><p class="eyebrow">CAPABILITIES</p><h2>專業能力 <em>Toolkit</em></h2></div>
-                <div class="skill-grid reveal">
-                    <article><i class="fas fa-laptop-code" aria-hidden="true"></i><h3>網頁與介面</h3><p>HTML、CSS、JavaScript、Vue、RWD 與前端協作。</p></article>
-                    <article><i class="fas fa-pen-nib" aria-hidden="true"></i><h3>視覺與品牌</h3><p>UI/UX、Logo、CI、平面設計與行銷素材製作。</p></article>
-                    <article><i class="fas fa-camera" aria-hidden="true"></i><h3>影像與活動</h3><p>攝影、剪輯、活動紀錄、團隊溝通與現場執行。</p></article>
-                </div>
-                <div class="tool-row reveal" aria-label="工具技能">
-                    <img src="assets/img/adobeicon/001-photoshop.svg" alt="Photoshop" /><img src="assets/img/adobeicon/003-illustrator.svg" alt="Illustrator" /><img src="assets/img/adobeicon/006-premier.svg" alt="Premiere" /><img src="assets/img/software/davinci-resolve.png" alt="DaVinci Resolve" title="DaVinci Resolve" /><img src="assets/img/software/Figma-logo.svg" alt="Figma" />
-                </div>
-            </section>
-
-            <section class="section content-section interests-section" id="interests">
-                <div class="section-heading reveal"><p class="eyebrow">INTERESTS</p><h2>持續探索 <em>Beyond Work</em></h2></div>
-                <p class="large-copy reveal">攝影、雜耍表演與活動籌辦，讓我練習在不同角色中觀察、協作與說故事；空閒時也持續學習 Arduino、Java、Python、Unity 等技術。</p>
-            </section>
-
-            <section class="section content-section" id="ai-projects">
-                <div class="section-heading reveal"><p class="eyebrow">AI COLLABORATION</p><h2>AI 協作 <em>Web Projects</em></h2></div>
-                <p class="hero-intro reveal">與 AI 協作實作開發網站專案，將火舞、攝影與流星社群相關的想法，轉化為可實際瀏覽與使用的網站。</p>
-                <div class="timeline">
-                    <article class="timeline-item reveal"><p class="timeline-date">01 / 攝影與紀錄</p><div><h3>南區火舞攝影網站</h3><p class="item-kicker">與 AI 協作開發</p><a class="action-button" href="https://spider1239.github.io/southareaFirePhoto.github.io/" target="_blank" rel="noopener noreferrer">瀏覽攝影網站 <i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div></article>
-                    <article class="timeline-item reveal"><p class="timeline-date">02 / 流星挑戰</p><div><h3>臺灣流星挑戰管理平台</h3><p class="item-kicker">與 AI 協作開發</p><a class="action-button" href="https://taiwan-meteor-challenge-manager.candidblimp2.chatgpt.site" target="_blank" rel="noopener noreferrer">開啟挑戰平台 <i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div></article>
-                    <article class="timeline-item reveal"><p class="timeline-date">03 / 火舞社群</p><div><h3>台灣火舞地圖＆資料庫</h3><p class="item-kicker">與 AI 協作開發</p><a class="action-button" href="https://flowdonkey0622.github.io/TaiwanFireDanceMap/" target="_blank" rel="noopener noreferrer">探索火舞地圖 <i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div></article>
-                </div>
-            </section>
-        </main>
-        <script src="js/scripts.js?v=f03a85496f69"></script>
-    </body>
+    <footer class="closing" id="contact">
+        <img class="closing-tent" src="assets/img/redesign/tent.svg" alt="">
+        <p class="closing-title" lang="en">This is my website</p>
+        <p class="closing-credit"><span lang="en">Design by</span><a href="#about">許晉豪</a></p>
+        <address class="contact closing-contact">
+            <a class="contact-phone" href="tel:+886918540850">(+886) 0918540850</a>
+            <ul class="social-links" aria-label="社群連結">
+                <li><a href="https://www.behance.net/spider1239cb1e" target="_blank" rel="noopener"><img src="assets/img/redesign/footer-behance.svg" width="52" height="52" alt="Behance"></a></li>
+                <li><a href="https://www.linkedin.com/in/bensonspihao" target="_blank" rel="noopener"><img src="assets/img/redesign/footer-linkedin.svg" width="52" height="52" alt="LinkedIn"></a></li>
+                <li><a href="https://x.com/6WdOQUUs9hLy0as" target="_blank" rel="noopener"><img src="assets/img/redesign/footer-x.svg" width="52" height="52" alt="X"></a></li>
+                <li><a href="https://github.com/spider1239" target="_blank" rel="noopener"><img src="assets/img/redesign/footer-github.svg" width="52" height="52" alt="GitHub"></a></li>
+            </ul>
+            <a class="contact-email" href="mailto:spider1239999@gmail.com">spider1239999@gmail.com</a>
+        </address>
+        <a class="language-link" href="en/index.html" lang="en" hreflang="en">English</a>
+    </footer>
+</body>
 </html>
