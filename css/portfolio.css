@@ -641,12 +641,23 @@ img { display: block; max-inline-size: 100%; }
 .closing-contact .contact-phone { justify-self: end; }
 .closing-contact .contact-email { justify-self: start; }
 .closing-contact .social-links { --divider: url("../assets/img/redesign/footer-social-line.svg"); }
-html[lang="en"] .closing-credit span { right: calc(50% + 104 * var(--u)); }
 html[lang="en"] .timeline-description { text-align: start; }
 html[lang="en"] .web-project-grid a { font-size: calc(21 * var(--u)); }
 
 @media (min-width: 1001px) {
     html { scroll-snap-type: y mandatory; }
+
+    html[lang="en"] .closing-credit {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        align-items: baseline;
+    }
+
+    html[lang="en"] .closing-credit span {
+        position: static;
+        justify-self: end;
+        margin-inline-end: calc(12 * var(--u));
+    }
 
     .page > section {
         display: grid;
@@ -796,7 +807,7 @@ html[lang="en"] .web-project-grid a { font-size: calc(21 * var(--u)); }
     .closing-title, .closing-credit { position: static; }
     .closing-title { font-size: 1.5rem; }
     .closing-credit { position: relative; margin-block-start: 0.75rem; font-size: clamp(1.65rem, 5vw, 2.25rem); }
-    .closing-credit span, html[lang="en"] .closing-credit span {
+    .closing-credit span {
         position: static;
         margin-inline-end: 0.5rem;
         font-size: 0.85rem;
