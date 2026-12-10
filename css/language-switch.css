@@ -1,0 +1,34 @@
+body > .language-link {
+    position: fixed;
+    z-index: 5;
+    top: calc(0.75rem + env(safe-area-inset-top));
+    left: calc(0.75rem + env(safe-area-inset-left));
+    display: grid;
+    place-items: center;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    padding: 0;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    background: #f8f6f0;
+    color: #004aa5;
+    font: 600 0.875rem system-ui, sans-serif;
+    text-decoration: none;
+}
+
+body > .language-link:hover, body > .language-link:focus-visible {
+    border-color: currentColor;
+    background: #004aa5;
+    color: #fff;
+}
+
+body > .language-link:focus-visible {
+    outline: 2px solid #004aa5;
+    outline-offset: 3px;
+}
+
+@media (max-width: 1240px) {
+    .portfolio-page .project-page-header {
+        padding-block-start: calc(4.25rem + env(safe-area-inset-top));
+    }
+}

@@ -15,11 +15,13 @@
     <meta property="og:url" content="https://spider1239.github.io/en/">
     <meta property="og:image" content="https://spider1239.github.io/assets/img/redesign/portrait.png">
     <link rel="preload" href="../assets/fonts/studio-han-serif-regular.otf" as="font" type="font/otf" crossorigin>
-    <link rel="stylesheet" href="../css/portfolio.css">
+    <link rel="stylesheet" href="../css/portfolio.css?v=20261211">
     <script src="../js/scripts.js" defer></script>
+    <link rel="stylesheet" href="../css/language-switch.css">
 </head>
 <body>
     <a class="skip-link" href="#work">Skip to work</a>
+    <a class="language-link" href="../index.html" lang="zh-Hant" hreflang="zh-Hant" aria-label="切換至繁體中文">中文</a>
     <img class="site-map" src="../assets/img/redesign/taiwan.svg" width="474" height="894" alt="">
     <main class="page">
         <section class="welcome" id="about" aria-labelledby="intro-title">
@@ -78,7 +80,17 @@
                 <div class="timeline-wave" aria-hidden="true">
                     <img src="../assets/img/redesign/timeline-wave.svg" width="1324" height="425" alt="">
                     <svg class="timeline-signal" viewBox="0 0 1324 425" focusable="false">
-                        <path pathLength="100" transform="translate(0 1.5)"/>
+                        <defs>
+                            <filter id="timeline-glow" filterUnits="userSpaceOnUse" x="-30" y="-30" width="1420" height="485" color-interpolation-filters="sRGB">
+                                <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="glow"/>
+                                <feMerge>
+                                    <feMergeNode in="glow"/>
+                                    <feMergeNode in="glow"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <path pathLength="100" transform="translate(0 1.5)" filter="url(#timeline-glow)"/>
                     </svg>
                 </div>
                 <button class="timeline-play" type="button" data-reveal data-pause-label="Pause experience timeline" aria-label="Play experience timeline" hidden>
@@ -183,7 +195,6 @@
             </ul>
             <a class="contact-email" href="mailto:spider1239999@gmail.com">spider1239999@gmail.com</a>
         </address>
-        <a class="language-link" href="../index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
     </footer>
 </body>
 </html>
