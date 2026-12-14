@@ -816,6 +816,7 @@ html[lang="en"] .web-project-grid a { font-size: calc(21 * var(--u)); }
 }
 
 @media (max-width: 560px) {
+    .contact { flex-direction: column; align-items: center; }
     .overview { grid-template-columns: 1fr; gap: 3.1rem; }
     .skills-lines { display: none; }
     .skill { padding-inline: 0.5rem; }
