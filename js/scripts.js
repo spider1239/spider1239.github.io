@@ -5,6 +5,49 @@ revealSection(document.querySelector(".web-projects"), 0.35);
 
 if (experience) initialiseTimeline(experience);
 
+const projectGrid = document.querySelector(".project-grid");
+if (projectGrid) {
+    const cards = [...projectGrid.children];
+    const openFolder = document.createElement("button");
+    openFolder.className = "showcase-open";
+    openFolder.setAttribute("aria-label", document.documentElement.lang === "en" ? "Show all projects" : "展開全部作品");
+    projectGrid.append(openFolder);
+    cards.forEach(card => card.inert = true);
+    projectGrid.classList.add("is-folded");
+
+    openFolder.addEventListener("click", event => {
+        const start = cards.map(card => ({
+            rect: card.getBoundingClientRect(),
+            width: card.offsetWidth,
+            angle: getComputedStyle(card).getPropertyValue("--angle")
+        }));
+        openFolder.remove();
+        projectGrid.classList.remove("is-folded");
+        cards.forEach(card => card.inert = false);
+        if (!event.detail) cards[0].querySelector("a").focus({ preventScroll: true });
+        if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        cards.forEach((card, index) => {
+            const { rect, angle } = start[index];
+            const end = card.getBoundingClientRect();
+            const x = rect.left - end.left + (rect.width - end.width) / 2;
+            const y = rect.top - end.top + (rect.height - end.height) / 2;
+            const scale = start[index].width / end.width;
+            const timing = { duration: 720, delay: [0, 95, 140, 45][index], fill: "backwards" };
+            const lift = end.width * [0.135, 0.07, 0.105, 0.15][index];
+            card.animate([
+                { translate: "0 0", easing: "ease-out" },
+                { translate: `0 -${lift}px`, offset: 0.4, easing: "ease-in-out" },
+                { translate: "0 0" }
+            ], timing);
+            card.animate([
+                { transform: `translate(${x}px, ${y}px) rotate(${angle}) scale(${scale})` },
+                { transform: "none" }
+            ], { ...timing, easing: "cubic-bezier(.25,.6,.25,1)" });
+        });
+    });
+}
+
 function revealSection(section, threshold) {
     if (!section || !("IntersectionObserver" in window)) return;
 

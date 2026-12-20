@@ -423,6 +423,74 @@ img { display: block; max-inline-size: 100%; }
     text-align: start;
 }
 
+.project-grid.is-folded {
+    --unit: min(var(--u), 0.19vw);
+    position: relative;
+    margin-inline: auto;
+    inline-size: calc(446 * var(--unit));
+    block-size: calc(416 * var(--unit));
+    background: url("../assets/img/redesign/showcase-back.svg") bottom / contain no-repeat;
+    clip-path: inset(-16% -5% 0 round 0 0 9% 9%);
+}
+
+.is-folded .project-card {
+    --card-u: var(--unit);
+    position: absolute;
+    inset: 0 auto auto 0;
+    transform: translate(calc(var(--x) * var(--unit)), calc(var(--y) * var(--unit))) rotate(var(--angle));
+    transition: transform 350ms ease-out;
+}
+
+.is-folded .project-card:nth-child(1) { --x: 26; --y: 15; --angle: -5.39deg; z-index: 4; }
+.is-folded .project-card:nth-child(2) { --x: 64; --y: 12; --angle: -0.82deg; z-index: 3; }
+.is-folded .project-card:nth-child(3) { --x: 103; --y: 12; --angle: 2.77deg; z-index: 2; }
+.is-folded .project-card:nth-child(4) { --x: 134; --y: 14; --angle: 5.09deg; z-index: 1; }
+.is-folded .project-rear, .portfolio:has(.is-folded) .portfolio-folder { display: none; }
+
+.showcase-open {
+    position: absolute;
+    inset: -14% -5% 0;
+    z-index: 5;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    outline-offset: -1rem;
+}
+
+.showcase-open::before {
+    --glass: url("../assets/img/redesign/showcase-glass.svg") center / contain no-repeat;
+    --layer: var(--glass), var(--glass), var(--glass), var(--glass);
+    content: "";
+    position: absolute;
+    inset: auto 4.545% 0;
+    aspect-ratio: 446 / 267;
+    transform: scaleX(-1);
+    --frost: linear-gradient(#d8dce4a8, #fff8f28c 61%, #f5d7bcaa);
+    background: var(--glass),
+        radial-gradient(ellipse 24% 66% at 84% 22%, #26334c63, transparent 94%),
+        radial-gradient(ellipse 32% 48% at 53% 28%, #cdd4db99, transparent),
+        linear-gradient(-90deg, #e8b68788, transparent 24% 74%, #edbc8f80),
+        var(--frost);
+    /* Stack the translucent SVG mask to keep the entire silhouette frosted. */
+    mask: var(--layer), var(--layer), var(--layer), var(--layer);
+    -webkit-backdrop-filter: blur(calc(44 * var(--unit))) saturate(115%);
+    backdrop-filter: blur(calc(44 * var(--unit))) saturate(115%);
+}
+
+/* WebKit can skip backdrop blur inside a masked layer. */
+@supports (-webkit-backdrop-filter: blur(1px)) or (background: -webkit-named-image(i)) {
+    .showcase-open::before {
+        --frost: linear-gradient(#d8dce4, #fff8f2 61%, #f5d7bc);
+    }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .project-grid.is-folded:hover .project-card:nth-child(1) { --x: 3; --y: -15; }
+    .project-grid.is-folded:hover .project-card:nth-child(2) { --x: 60; --y: -24; }
+    .project-grid.is-folded:hover .project-card:nth-child(3) { --x: 129; --y: -28; }
+    .project-grid.is-folded:hover .project-card:nth-child(4) { --x: 159; --y: -41; }
+}
+
 .project-card {
     --card-u: var(--u);
     position: relative;
