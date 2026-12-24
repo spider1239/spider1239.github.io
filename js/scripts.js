@@ -6,7 +6,7 @@ revealSection(document.querySelector(".web-projects"), 0.35);
 if (experience) initialiseTimeline(experience);
 
 const projectGrid = document.querySelector(".project-grid");
-if (projectGrid) {
+if (projectGrid && new URLSearchParams(window.location.search).get("work") !== "open") {
     const cards = [...projectGrid.children];
     const openFolder = document.createElement("button");
     openFolder.className = "showcase-open";
@@ -24,6 +24,9 @@ if (projectGrid) {
         openFolder.remove();
         projectGrid.classList.remove("is-folded");
         cards.forEach(card => card.inert = false);
+        const url = new URL(window.location.href);
+        url.searchParams.set("work", "open");
+        history.replaceState(history.state, "", url);
         if (!event.detail) cards[0].querySelector("a").focus({ preventScroll: true });
         if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
@@ -51,13 +54,13 @@ if (projectGrid) {
 function revealSection(section, threshold) {
     if (!section || !("IntersectionObserver" in window)) return;
 
-    section.classList.add("reveal-pending");
     const observer = new IntersectionObserver((entries) => {
         if (!entries.some((entry) => entry.intersectionRatio >= threshold)) return;
         section.classList.add("is-revealed");
         observer.disconnect();
     }, { threshold });
     observer.observe(section);
+    section.classList.add("reveal-pending");
 }
 
 function initialiseTimeline(section) {
@@ -158,9 +161,17 @@ if (footerContact && "IntersectionObserver" in window) {
 const languageLink = document.querySelector(".language-link");
 if (languageLink) {
     const base = languageLink.getAttribute("href");
+    const sections = [...document.querySelectorAll(".page > section[id], .closing[id]")];
     const updateLanguageLink = () => {
-        languageLink.setAttribute("href", base + window.location.hash);
+        const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+        const current = atBottom ? sections.at(-1) :
+            sections.findLast(section => section.getBoundingClientRect().top <= window.innerHeight / 3);
+        const work = projectGrid && !projectGrid.classList.contains("is-folded") ? "?work=open" : "";
+        const hash = current ? "#" + current.id : window.location.hash;
+        languageLink.setAttribute("href", base + work + hash);
     };
     updateLanguageLink();
+    languageLink.addEventListener("pointerdown", updateLanguageLink);
+    languageLink.addEventListener("click", updateLanguageLink);
     window.addEventListener("hashchange", updateLanguageLink);
 }
